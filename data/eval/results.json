@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-19T10:23:20+00:00",
+  "run_at": "2026-12-02T00:36:02+00:00",
   "test_set": "test_set.json",
   "attack_version": "20.1",
   "embedding_model": "BAAI/bge-small-en-v1.5",
@@ -994,8 +994,8 @@
           0.651
         ],
         [
-          "CVE-2020-17519",
-          0.647
+          "CVE-2026-61500",
+          0.648
         ]
       ],
       "hit": true,
